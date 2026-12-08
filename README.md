@@ -4,6 +4,9 @@
 ![Zero Secrets](https://shields.io)
 ![Python 3.10+](https://shields.io)
 
+![Purchasing Power Chart](assets/purchasing_power_chart.svg)
+
+
 **What happens when you convert 100 shovels from 2016 into Sberbank Total Return shares or Bitcoin in 2026 — and how do you stop an LLM from hallucinating historical prices?**
 
 This repository bridges **cross-asset purchasing power analytics** with **deterministic fact-anchored auditing** for financial AI pipelines.
@@ -32,4 +35,3 @@ git clone https://github.com<your-username>/purchasing-power-audit-engine.git
 cd purchasing-power-audit-engine
 python showcase_demo.py
 ```
-![Purchasing Power Chart](assets/purchasing_power_chart.svg)
