@@ -20,3 +20,6 @@ Compare 20 verified macro, market, and real-world consumer benchmarks (CBR FX, S
 ```bash
 python dashboard_app.py
 ```
+
+### Run in Browser (No Install)
+Click green **<> Code** -> **Codespaces** -> **Create codespace on main**, then run python dashboard_app.py (or **Code -> Download ZIP** and run locally).
