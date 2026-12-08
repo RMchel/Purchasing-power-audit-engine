@@ -32,3 +32,4 @@ git clone https://github.com<your-username>/purchasing-power-audit-engine.git
 cd purchasing-power-audit-engine
 python showcase_demo.py
 ```
+![Purchasing Power Chart](assets/purchasing_power_chart.svg)
