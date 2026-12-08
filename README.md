@@ -4,7 +4,7 @@
 ![Zero Secrets](https://shields.io)
 ![Python 3.10+](https://shields.io)
 
-![Purchasing Power Chart](assets/purchasing_power_chart.svg)
+![Purchasing Power Chart](assets/purchasing_power_chart.png)
 
 
 **What happens when you convert 100 shovels from 2016 into Sberbank Total Return shares or Bitcoin in 2026 — and how do you stop an LLM from hallucinating historical prices?**
