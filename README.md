@@ -1,37 +1,22 @@
-# Purchasing Power & LLM Fact-Audit Engine
+# Purchasing Power & LLM Fact-Audit Studio
 
 ![Data Audit](https://shields.io)
-![Zero Secrets](https://shields.io)
-![Python 3.10+](https://shields.io)
+![Assets](https://shields.io)
+![Zero Dependencies](https://shields.io)
 
-![Purchasing Power Chart](assets/purchasing_power_chart.png)
+![Purchasing Power Chart](CHART_PREVIEW.png)
 
+**Interactive cross-asset purchasing power studio (2015–2026) & deterministic LLM fact-auditor.**
 
-**What happens when you convert 100 shovels from 2016 into Sberbank Total Return shares or Bitcoin in 2026 — and how do you stop an LLM from hallucinating historical prices?**
+Compare 20 verified macro, market, and real-world consumer benchmarks (CBR FX, Sberbank Total Return, Gold, Bitcoin, Gasoline, Bread, Lada Granta, Real Estate, and the viral **"Shovel Index"**), add your own items via the browser UI, and verify numerical claims in LLM outputs.
 
-This repository bridges **cross-asset purchasing power analytics** with **deterministic fact-anchored auditing** for financial AI pipelines.
-
-## Core Capabilities
-- **4-Layer Verified Data Matrix (`macro_basket_data.py`):** Macro FX (CBR), Financial Markets (Equities Total Return, Gold, BTC), Consumer Basket (Fuel, Milk, Bread), and the viral **"Shovel Index"** — each stamped with source provenance.
-- **Cross-Asset Time Converter (`cross_converter_engine.py`):** Convert any real-world good or financial asset into any other across a 10+ year cycle, plus a *"Salary Then vs. Now"* purchasing power calculator.
-- **LLM Hallucination Meter (`hallucination_meter.py`):** Parses numerical claims and years from raw LLM outputs or articles and grades them (`VERIFIED`, `DRIFT_WARNING`, `HALLUCINATION`) against verified benchmarks.
-## Example Output (`python showcase_demo.py`)
-```text
-=== SALARY PURCHASING POWER (45,000 RUB in 2016 -> 2026 Equivalent) ===
-  - USD (CBR Official):       55,889 RUB (x1.24)
-  - Gasoline AI-92 (1L):      79,231 RUB (x1.76)
-  - Wheat Bread (Loaf):       97,042 RUB (x2.16)
-  - Gold (1g):               141,381 RUB (x3.14)
-  - Shovel Index (Retail):   161,250 RUB (x3.58)
-
-=== LLM FACT-AUDIT ("Hallucination Meter") ===
-  Input:  "In 2016 USD was 67 RUB, and a shovel cost 900 RUB."
-  Result: claims_verified:1/2 -> USD: VERIFIED (67.03) | Shovel: HALLUCINATION (+150.0% vs 360.0)
-```
+## Key Modules
+- **`dashboard_app.py`** — Local dark-mode web studio (`127.0.0.1:8765`): 6-asset interactive chart builder, cross-asset swap calculator, custom item editor, and live LLM fact-checker.
+- **`macro_basket_data.py`** — 20 verified historical series (2015–2026) with source provenance stamps.
+- **`cross_converter_engine.py`** — Cross-asset converter and *"Salary Then vs. Now"* purchasing power calculator.
+- **`hallucination_meter.py`** — Deterministic auditor that grades numerical claims (`VERIFIED`, `DRIFT_WARNING`, `HALLUCINATION`).
 
 ## Quick Start
 ```bash
-git clone https://github.com<your-username>/purchasing-power-audit-engine.git
-cd purchasing-power-audit-engine
-python showcase_demo.py
+python dashboard_app.py
 ```
